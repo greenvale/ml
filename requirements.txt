@@ -1,0 +1,5 @@
+torch
+safetensors
+huggingface_hub
+transformers   # tokenizer, and the reference model used only by the tests
+pytest
